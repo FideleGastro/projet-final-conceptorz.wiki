@@ -22,8 +22,5 @@
 * [Méthode](https://github.com/FideleGastro/projet-final-conceptorz/wiki/M%C3%A9thode)
 * [Outils](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Outils)
  
-First Header | Second Header
------------- | -------------
-Content from cell 1 | Content from cell 2
-Content in the first column | Content in the second column
+
 
