@@ -1,2 +1,5 @@
 {{ name app }}
-{{ name app }}
+
+{{ crédit }}
+
+{{ école }}
