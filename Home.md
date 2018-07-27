@@ -5,7 +5,7 @@
 * le contexte
 * Résumé de l'application
 
-**2. Analysse des besoins**
+**2. Analyse des besoins**
 
 * Personas
 * UXmap
