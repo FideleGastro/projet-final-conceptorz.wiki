@@ -7,7 +7,7 @@
 
 **2. Analyse des besoins**
 
-* Personas
+* Persona
 * UXmap
 * Prototypage
 
