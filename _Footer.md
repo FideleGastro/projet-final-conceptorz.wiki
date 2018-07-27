@@ -3,3 +3,5 @@
 {{ crédit }}
 
 {{ école }}
+
+{{ author }}
