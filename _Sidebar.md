@@ -1,3 +1,0 @@
-* annexe
-* annexe
-* annexe
