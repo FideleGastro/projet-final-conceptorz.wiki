@@ -1,4 +1,4 @@
-## PRIMAIRE 
+## PERSONA PRIMAIRE 
 
 x | LOGIN | IMPORT CSV | MAPPING | MODELE | EXPORT CSV
 ------------ | ------------- | ------------- | ------------ | ------------- | -------------
@@ -8,7 +8,7 @@ Expérience | Content in the second column | Content in the second column | Cont
 Amélioration | Content in the second column | Content in the second column | Content from cell 1 | Content  | Content from cell 2 
 Problème  | Content in the second column | Content in the second column | Content from cell 1 | Content | Content from cell 2 
 
-## SECONDAIRE
+## PERSONA SECONDAIRE
 
  x | LOGIN | IMPORT CSV | MAPPING | MODELE | EXPORT CSV
 ------------ | ------------- | ------------- | ------------ | ------------- | -------------
