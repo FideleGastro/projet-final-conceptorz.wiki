@@ -1,8 +1,8 @@
 
 **1. Présentation du projet**
 
-* les problématiques
-* le contexte
+* Les problématiques
+* Le contexte
 * Résumé de l'application
 
 **2. Analyse des besoins**
@@ -13,11 +13,13 @@
 
 **3. Conception**
 
-* description fonctionnelle des besoins
+* Description fonctionnelle des besoins
 * Critères d'acceptabilité du produit
 * Solution technique
 
 **5. Méthode de gestion de projet**
 
-* Méthode 
+* Méthode
+* Outils
+ 
 
