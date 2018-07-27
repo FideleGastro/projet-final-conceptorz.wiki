@@ -1,4 +1,4 @@
-# Waterfall 
+ ## Waterfall 
 
 * Exigences (analyse des besoins du donneur d'ordre) ;
 * Conception ;
