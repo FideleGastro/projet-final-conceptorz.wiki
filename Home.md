@@ -17,7 +17,7 @@
 * [Critères d'acceptabilité du produit](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Crit%C3%A8res-d'acceptabilit%C3%A9-du-produit)
 * [Solution technique](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Solution-technique)
 
-**5. Méthode de gestion de projet**
+**4. Méthode de gestion de projet**
 
 * [Méthode](https://github.com/FideleGastro/projet-final-conceptorz/wiki/M%C3%A9thode)
 * [Outils](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Outils)
