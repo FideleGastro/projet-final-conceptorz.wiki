@@ -14,9 +14,9 @@
 
 **3. Conception**
 
-1.  [Description fonctionnelle des besoins](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Description-fonctionnelle-des-besoins)
-1.  [Critères d'acceptabilité du produit](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Crit%C3%A8res-d'acceptabilit%C3%A9-du-produit)
-1.  [Solution technique](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Solution-technique)
+1.  [Description fonctionnelle des besoins](https://github.com/FideleGastro/projet-final-conceptorz/wiki/4.-1.-Description-fonctionnelle-des-besoins)
+1.  [Critères d'acceptabilité du produit](https://github.com/FideleGastro/projet-final-conceptorz/wiki/4.-2.-Crit%C3%A8res-d'acceptabilit%C3%A9-du-produit)
+1.  [Solution technique](https://github.com/FideleGastro/projet-final-conceptorz/wiki/4.-3.--Solution-technique)
 
 **4. Méthode de gestion de projet**
 
