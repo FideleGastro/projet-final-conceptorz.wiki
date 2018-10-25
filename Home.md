@@ -3,7 +3,7 @@
 
 1.  [Le contexte](https://github.com/FideleGastro/projet-final-conceptorz/wiki/1.-1.-Le-contexte)
 1.  [Problématiques & Objectifs](https://github.com/FideleGastro/projet-final-conceptorz/wiki/1.-2.-Probl%C3%A9matiques-&-Objectifs)
-1.  [Résumé de l'application](https://github.com/FideleGastro/projet-final-conceptorz/wiki/1.-3.-Description-de-l'existant)
+1.  [Description de l'existant](https://github.com/FideleGastro/projet-final-conceptorz/wiki/1.-3.-Description-de-l'existant)
 
 
 **2. Analyse des besoins**
