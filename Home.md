@@ -8,9 +8,9 @@
 
 **2. Analyse des besoins**
 
-1.  [Persona](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Persona)
-1. [UXmap](https://github.com/FideleGastro/projet-final-conceptorz/wiki/UXmap)
-1.  [Prototypage](https://github.com/FideleGastro/projet-final-conceptorz/wiki/Prototypage)
+1.  [Persona](https://github.com/FideleGastro/projet-final-conceptorz/wiki/2.-2.-Persona)
+1.  [UXmap](https://github.com/FideleGastro/projet-final-conceptorz/wiki/2.-2.-UXmap)
+1.  [Prototypage](https://github.com/FideleGastro/projet-final-conceptorz/wiki/2.-3.-Prototypage)
 
 **3. Conception**
 
